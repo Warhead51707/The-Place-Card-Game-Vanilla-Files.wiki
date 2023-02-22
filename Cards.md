@@ -14,6 +14,6 @@ Example:
 {
   "name": "Noob",
   "description": "A classic Roblox character",
-  "thumbnail": "https://cdn.discordapp.com/attachments/894269220509081712/1077808567748415570/noob.png"
+  "thumbnail": "https://cdn.discordapp.com/attachments/894269220509081712/1077808567748415570/noob.png" //Image link
 }
 ```
