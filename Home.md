@@ -1,1 +1,1 @@
-Welcome to the The-Place-Card-Game-Vanilla-Files wiki!
+# The Place: Trading Card Game Vanilla Files Documentation 
