@@ -2,6 +2,8 @@
 
 Oh yeah! Cards! The main way of the game folks. Check out that sweet table below for all the needs-to-know on cards.
 
+Location: **cards/card_name.json**
+
 | Component   |    Desc    |
 |----------|:-------------:|
 | name |  String - Name of this Card |
