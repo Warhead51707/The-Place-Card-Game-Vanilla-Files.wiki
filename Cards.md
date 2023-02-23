@@ -12,8 +12,8 @@ Location: **cards/card_name.json**
 | thumbnail   | String (image link) - Main image for this card |
 | rarity      | String (rarity) - Rarity of the card |
 | stats       | Object - Determines the stats of this card |
-|             | Subtable           |
-|             |---------------------|
+|-------------|--------------------------------------------|
+| test | test |
 
 Example:
 
