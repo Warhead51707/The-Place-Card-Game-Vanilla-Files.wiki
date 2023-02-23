@@ -11,6 +11,7 @@ Location: **cards/card_name.json**
 | description | String - Description for this card |
 | thumbnail   | String (image link) - Main image for this card |
 | rarity      | String (rarity) - Rarity of the card |
+
 | stats       | Object - Determines the stats of this card |
 |-------------|--------------------------------------------|
 | test | test |
