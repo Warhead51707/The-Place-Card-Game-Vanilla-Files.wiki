@@ -5,10 +5,19 @@ Oh yeah! Cards! The main way of the game folks. Check out that sweet table below
 Location: **cards/card_name.json**
 
 | Component   |    Desc    |
-|----------|:-------------:|
-| name |  String - Name of this Card |
+|-------------|-------------|
+| identifier  | String - identifier for this card |
+| name        | String - Name of this Card |
 | description | String - Description for this card |
-| thumbnail | String (image link) - Main image for this card
+| thumbnail   | String (image link) - Main image for this card |
+| rarity      | String (rarity) - Rarity of the card |
+| stats       | Object - Determines the stats of this card |
+|             |             |
+| Subtable    |             |
+|-------------|-------------|
+| Attribute 1 | Number - The value of attribute 1 |
+| Attribute 2 | Number - The value of attribute 2 |
+| Attribute 3 | Number - The value of attribute 3 |
 
 Example:
 
