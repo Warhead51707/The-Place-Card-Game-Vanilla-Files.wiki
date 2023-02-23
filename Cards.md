@@ -12,12 +12,7 @@ Location: **cards/card_name.json**
 | thumbnail   | String (image link) - Main image for this card |
 | rarity      | String (rarity) - Rarity of the card |
 | stats       | Object - Determines the stats of this card |
-|             |             |
-| Subtable    |             |
-|-------------|-------------|
-| Attribute 1 | Number - The value of attribute 1 |
-| Attribute 2 | Number - The value of attribute 2 |
-| Attribute 3 | Number - The value of attribute 3 |
+|             | Test           |
 
 Example:
 
