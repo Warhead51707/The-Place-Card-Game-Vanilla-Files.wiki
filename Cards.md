@@ -14,7 +14,7 @@ Location: **cards/card_name.json**
 
 | stats       | Object - Determines the stats of this card |
 |-------------|--------------------------------------------|
-| test | test |
+| health | Integer - Start health for this card |
 
 Example:
 
