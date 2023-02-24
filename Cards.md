@@ -20,7 +20,7 @@ Location: **cards/card_name.json**
 | speed | Integer - Speed value for this card |
 | luck | Integer - Luck value of the card |
 
-Example:
+## Example
 
 ```json
 {
