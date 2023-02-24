@@ -1,6 +1,8 @@
 # Lang Files
 
 Location: **/en_us.lang**
+ 
+**Currently, lang files do not support other languages**
 
 Lang files allow for ease of access to the text in The Place: Trading Card Game. Currently, lang is primarily used for errors, items, and simple stuff. Embeds aren’t supported with lang. 
 
